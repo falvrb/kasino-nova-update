@@ -1,4 +1,4 @@
 {
-  "version": "1.1.0",
-  "notes": "Versi awal: online P2P pakai room code, menu Cek Update."
+  "version": "1.1.1",
+  "notes": "Top up baru: pilih metode, lalu scan QR apa saja pakai kamera. Tiap scan +Rp 1.000.000."
 }
